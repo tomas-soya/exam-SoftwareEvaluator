@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "groups": [
+    {
+      "title": "软件评测师复习资料",
+      "chapters": [
+        "basics/01-基础概念.md",
+        "cs-foundations/01-计算机与网络基础.md",
+        "db-foundations/01-数据库基础.md",
+        "se-process/01-软件工程与测试管理.md",
+        "testing-tech/01-软件测试技术与方法.md",
+        "quality-arch/01-质量特性与架构评测.md"
+      ],
+      "output": "review.md"
+    }
+  ]
+}
