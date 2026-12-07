@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "kitVersion": "0.2.2",
+  "bankSchemaVersion": 1,
+  "files": {
+    "adapters/reference/index.mjs": "3c8566c9b1bb9c2d9b9b4d24455673c0db9a47b89cdb61decbef469c7b4b1d82",
+    "packages/bank-tools/package.json": "9d224ae12039bca8139adc4f7ee4db0eca476c88a3fecec69031900acc6f99be",
+    "packages/bank-tools/src/index.mjs": "87d09160119ac26b64919bcec15a471ba0875cc964cf63da147295db91b48cfd",
+    "packages/contracts/package.json": "292f6b27caa4be528c46b5bc8f39efc3d33de6ace165a26f3e2f8c8d07e02c26",
+    "packages/contracts/src/index.mjs": "488ea8ec38ce9fc650f5ffc990011a8282b15513967762929194b11ef167f945",
+    "packages/llm/package.json": "c9e217f22332b24ada2e6d2bd1e1c39116dedfd56817dc652df4b6fe2cce39d3",
+    "packages/llm/src/index.mjs": "2238af76cfa13939d018892384d9716bb7af3e97fe76225359cc4532d5e55103",
+    "packages/material-tools/package.json": "5f093ee367b97c1340edae020f94fb3e5ea43b2c72d0d84ed02918ea3bd9f65f",
+    "packages/material-tools/src/index.mjs": "25c880a94f8a9eca9d2c5107045025752091117a14e467bbab0653dfa86cedca",
+    "packages/service/package.json": "b8f4a355fbfc934cd0b56689f9a68f1d956e8944e6faf8daaaae7242aa516402",
+    "packages/service/src/http.mjs": "82191f4e3985e7a78c816417cb2f7362aafdd38d60e173fa2cec9312c0a5f263",
+    "packages/service/src/index.mjs": "44e6c0efff48c80a1cf8b6756397d83009f1e63a24d3bbfaf3ed8a8140a08db3",
+    "packages/web/package.json": "c2b51dd02a935626a5a3d3cb4d1ef4c0bf8125bccf1934220b47bfb35c4fe50b",
+    "packages/web/public/app.js": "f5ca76f0cf012bb167696bcd2c86cf614d3f8007d212972f2c30ac09c48fd205",
+    "packages/web/public/index.html": "66b56c1154d9dc038949784ef3369cf79925c3cc070338c22bdff2b2f0cb84ab",
+    "packages/web/public/style.css": "005edc38f6c44e530d38581c978c81b6a24d906ba6b47535f876152365722ac5",
+    "tools/check-project.mjs": "5d8da421b228c7348aad425cdbbeb915cdf8668a30fc174473aebd9bf049fa77",
+    "tools/materials.mjs": "eebf7b435211e5dad4af40324225861069b93164c1fc906f746435ebc58e469f",
+    "tools/serve.mjs": "76d657fef1e59428d9440f7fe00a66835ab623e1365ca330c9c9b4f2c132a9bd",
+    "tools/smoke-project.mjs": "f50aa5dc9394d568c0fa872f2ee6bfae7f14482a36832a5210702a51861a6fe3",
+    "tools/verify-product.mjs": "138cdd09d62e811f72d8277e3b70f228df172148ee3387db00e1dd2a972d2a1d"
+  },
+  "sourceCommit": "51965e9f63a2d4b13c36efc71672ab5a42379842"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "software-evaluator",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.17.0"
+  },
+  "scripts": {
+    "start": "node tools/serve.mjs .",
+    "test": "node tools/smoke-project.mjs .",
+    "verify": "node tools/check-project.mjs .",
+    "materials": "node tools/materials.mjs ."
+  }
+}

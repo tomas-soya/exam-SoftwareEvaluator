@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "examId": "software-evaluator",
+  "title": "软件评测师",
+  "bankSchemaVersion": 1,
+  "port": 3132,
+  "paths": {
+    "bank": "bank",
+    "materials": "materials",
+    "database": "data/app.db"
+  },
+  "chapters": [
+    {
+      "id": "basics",
+      "title": "基础概念"
+    },
+    {
+      "id": "cs-foundations",
+      "title": "计算机与网络基础"
+    },
+    {
+      "id": "db-foundations",
+      "title": "数据库基础"
+    },
+    {
+      "id": "se-process",
+      "title": "软件工程与测试管理"
+    },
+    {
+      "id": "testing-tech",
+      "title": "软件测试技术与方法"
+    },
+    {
+      "id": "quality-arch",
+      "title": "质量特性与架构评测"
+    }
+  ],
+  "scoring": {
+    "adapter": "reference"
+  }
+}

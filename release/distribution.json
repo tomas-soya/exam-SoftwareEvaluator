@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "approvedBankSha256": "4e6eb5cb42ba93330cab934114f7dd97bf6cea57c5a615662fde196dbcfa0710",
+  "approvedMaterialHashes": {
+    "manifest.json": "5c8c7585f3cbd529e552429c4f13de525d8ef37dffa99b438045efcda3a72c7c",
+    "basics/01-基础概念.md": "d257642351c10c9402a34687d5227c76530bf0302226e8a13c2273084423b902",
+    "review.md": "651ecd214b641dc2881112eb2f1bdee7a68c1f23199cc390d27af797fa47d9f4"
+  }
+}
